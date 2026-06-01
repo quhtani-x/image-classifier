@@ -4,10 +4,11 @@ import tensorflow as tf
 from tensorflow.keras.applications.mobilenet_v2 import (
     MobileNetV2, preprocess_input, decode_predictions)
 from tensorflow.keras.preprocessing import image
+# DISCLAIMER , some of the comments has been added by Ai as my code didnt have much comments and i told the Ai to explain the code , also remove dead commented code
 
 # point this at any photo and it tells you whats in it. it uses MobileNetV2,
 # a model already trained on millions of images (1000 categories), so i dont
-# have to train anything myself. this is "transfer learning" basically.
+# have to train anything myself. this is "transfer learning" basically lol .
 # pip install tensorflow pillow numpy
 
 # load the pretrained model once
